@@ -368,3 +368,17 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .stack .core-name { padding-left: 44px; }
 .stack .core-name::before { left: 12px; }
 .foot-legal .nw { white-space: nowrap; }
+/* §3: the ring is sized and placed from the section's own box, so the whole ring and the loop
+   always sit inside it with a margin (contours may still run off the edges). --d is the ring's
+   diameter; the svg's canvas is 3.5057 d wide, 2.5197 d tall, ring centre at (2.4321 d, 1.4728 d) */
+.ch-anyone .field-box { position: absolute; inset: 0; z-index: -1; pointer-events: none; container-type: size; }
+@media (min-width: 1024px) {
+  .ch-anyone .field-box .field-d {
+    /* never so large that the loop rises behind the headline's first line (its top sits about
+       .42 d above the ring's centre; the line ends about 190px + .96 of the headline size down) */
+    --d: min(36cqw, 80cqh, (100cqh - 210px - min(7.3cqw, 119px)) / 1.06);
+    --cx: min(78cqw, 100cqw - var(--d) * .58);
+    --cy: max(var(--d) * .58, 100cqh - var(--d) * .64);
+    inset: auto; left: calc(var(--cx) - var(--d) * 2.4321); top: calc(var(--cy) - var(--d) * 1.4728);
+    width: calc(var(--d) * 3.5057); height: calc(var(--d) * 2.5197); }
+}
