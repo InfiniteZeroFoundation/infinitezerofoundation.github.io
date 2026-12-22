@@ -196,7 +196,8 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
   background: radial-gradient(52% 56% at 22% 30%, rgba(0, 0, 0, .82), rgba(0, 0, 0, .4) 60%, transparent 80%); }
 .ch-anyone .h-giant { font-size: clamp(44px, 7.6vw, 124px); line-height: .96; letter-spacing: -.055em; color: #f7f9ff; }
 .h-giant > span { display: block; white-space: nowrap; }
-.h-giant > .grad { width: fit-content; max-width: 100%; }
+/* the gradient only paints inside the box, so the box must hold the descenders and the full stop */
+.h-giant > .grad { width: fit-content; max-width: none; padding: 0 .1em .22em 0; margin-bottom: -.22em; }
 .ch-anyone .body { margin-top: 48px; max-width: 32em; font-size: clamp(18px, 1.4vw, 20px); color: #d3dbee; }
 
 /* 4 · checked: a close crop on the crossing, electric */
