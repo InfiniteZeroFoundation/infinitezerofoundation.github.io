@@ -400,3 +400,4 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .backed-logo.is-clear { filter: brightness(0) invert(1); opacity: .92; }
 .backed a:hover, .backed a:focus-visible { text-decoration: underline; text-underline-offset: 5px; }
 @media (max-width: 700px) { .backed { gap: 30px; padding-bottom: 44px; } .backed .backed-n { gap: 20px 28px; min-height: 0; } .backed > div { width: 100%; } }
+.symbols{position:absolute}
