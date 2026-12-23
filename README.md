@@ -1,7 +1,7 @@
 # infinitezerofoundation.github.io
 
 The source of the Infinitezero Network website, served by GitHub Pages at
-**https://infinitezerofoundation.github.io**.
+**https://infinitezero.network**.
 
 Infinitezero Network is an open-source network for training AI, built so models can learn
 across everyday computers and apps, right where the data already is.

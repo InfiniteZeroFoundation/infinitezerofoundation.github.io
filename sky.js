@@ -1,3 +1,27 @@
+// Supporters: each name becomes a logo when logo-<name>.png or .svg sits next to this page.
+// Logos with a clear background are shown in white, so they match; anything else is left as it is.
+(function () {
+  document.querySelectorAll('[data-logo]').forEach(function (el) {
+    var name = el.textContent.replace(/\u00a0/g, ' '), kinds = ['png', 'svg'];
+    (function next() {
+      var kind = kinds.shift(); if (!kind) return;
+      var img = new Image();
+      img.onerror = next;
+      img.onload = function () {
+        img.alt = name; img.className = 'backed-logo';
+        try {
+          var c = document.createElement('canvas'), x = c.getContext('2d'); c.width = c.height = 40;
+          x.drawImage(img, 0, 0, 40, 40);
+          if ([[0, 0], [39, 0], [0, 39], [39, 39]].every(function (p) { return x.getImageData(p[0], p[1], 1, 1).data[3] < 40; })) img.className += ' is-clear';
+        } catch (e) {}
+        if (el.hasAttribute('data-keep-name')) { img.alt = ''; el.insertBefore(img, el.firstChild); el.classList.add('has-mark'); return; }
+        el.textContent = ''; el.appendChild(img); el.title = name; el.classList.add('is-logo');
+      };
+      img.src = 'logo-' + el.getAttribute('data-logo') + '.' + kind;
+    })();
+  });
+})();
+
 // Hero starfield: drawn once, and again only when the window is resized.
 // Nothing here animates; the loop mark is a static inline SVG.
 (function () {
