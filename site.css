@@ -411,4 +411,5 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .motto > .was + .was { color: #d3dcf2; }
 .motto > .grad { max-width: 11.5em; margin: 32px auto 0; padding-bottom: .12em; font-size: clamp(42px, 7.2vw, 112px); line-height: .98; letter-spacing: -.055em; }
 .coda-actions { justify-content: center; margin-top: 48px; }
+@media (max-width: 1023px) { .coda-mark { width: min(580px, 120vw); } }
 @media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
