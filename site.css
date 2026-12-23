@@ -402,3 +402,13 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .backed a:hover, .backed a:focus-visible { text-decoration: underline; text-underline-offset: 5px; }
 @media (max-width: 700px) { .backed { gap: 30px; } .backed .backed-n { gap: 20px 28px; min-height: 0; } .backed > div { width: 100%; } }
 .symbols{position:absolute}
+
+/* coda: two quiet lines build to one large payoff, set over the mark */
+.ch-coda { padding-top: 120px; padding-bottom: 120px; }
+.coda { position: relative; }
+.coda-mark { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(860px, 120vw); margin: 0; transform: translate(-50%, -50%); opacity: .26; }
+.motto > .was { font-size: clamp(20px, 2.1vw, 32px); line-height: 1.4; letter-spacing: -.025em; color: #9eabc9; }
+.motto > .was + .was { color: #d3dcf2; }
+.motto > .grad { max-width: 11.5em; margin: 32px auto 0; padding-bottom: .12em; font-size: clamp(42px, 7.2vw, 112px); line-height: .98; letter-spacing: -.055em; }
+.coda-actions { justify-content: center; margin-top: 48px; }
+@media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
