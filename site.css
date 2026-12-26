@@ -429,16 +429,13 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
   .diff tbody td:nth-child(2)::before { content: "Usually: "; }
 }
 
-/* coda: the whole mark on its side, infinity always inside its zero; each loop holds one line */
-.ch-coda { padding-top: 96px; padding-bottom: 120px; }
-.turn { position: relative; width: min(800px, 100%); margin: 0 auto; }
-.turn svg { display: block; width: 100%; height: auto; overflow: visible; }
-.lobe { position: absolute; top: 50%; left: 28.5%; width: 27%; transform: translate(-50%, -50%); text-align: center;
-  font: 500 clamp(17px, 2.7vw, 22px)/1.25 var(--display); letter-spacing: -.025em; color: #aebbd9; text-wrap: balance; }
-.lobe-2 { left: 72.5%; color: #dfe7fa; }
-.motto > .grad { max-width: 15em; margin: 48px auto 0; padding-bottom: .12em; font-size: clamp(40px, 5.8vw, 88px); line-height: 1; letter-spacing: -.05em; }
-.coda-actions { justify-content: center; margin-top: 40px; }
-@media (max-width: 759px) {
-  .lobe { left: 50%; top: 22%; width: 60%; font-size: 20px; } .lobe-2 { top: 77%; }
-  .coda-actions { align-items: center; }
-}
+/* coda: two quiet lines build to one large payoff, set over the mark */
+.ch-coda { padding-top: 120px; padding-bottom: 120px; }
+.coda { position: relative; }
+.coda-mark { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(860px, 120vw); margin: 0; transform: translate(-50%, -50%); opacity: .26; }
+.motto > .was { font-size: clamp(20px, 2.1vw, 32px); line-height: 1.4; letter-spacing: -.025em; color: #9eabc9; }
+.motto > .was + .was { color: #d3dcf2; }
+.motto > .grad { max-width: 12em; margin: 24px auto 0; padding-bottom: .12em; font-size: clamp(32px, 4.2vw, 60px); line-height: 1.04; letter-spacing: -.045em; }
+.coda-actions { justify-content: center; margin-top: 48px; }
+@media (max-width: 1023px) { .coda-mark { width: min(580px, 120vw); } }
+@media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
