@@ -429,19 +429,16 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
   .diff tbody td:nth-child(2)::before { content: "Usually: "; }
 }
 
-/* coda: the mark turned on its side, so the figure becomes infinity; each loop holds one line */
-.ch-coda { padding-top: 112px; padding-bottom: 128px; }
-.turn { position: relative; max-width: 1180px; margin: 0 auto; }
+/* coda: the whole mark on its side, infinity always inside its zero; each loop holds one line */
+.ch-coda { padding-top: 96px; padding-bottom: 120px; }
+.turn { position: relative; width: min(800px, 100%); margin: 0 auto; }
 .turn svg { display: block; width: 100%; height: auto; overflow: visible; }
-.turn-m.turn-m { display: none; }
-.lobe { position: absolute; top: 50%; left: 23.5%; width: 26%; transform: translate(-50%, -50%); text-align: center;
-  font: 500 clamp(20px, 2.5vw, 36px)/1.18 var(--display); letter-spacing: -.03em; color: #aebbd9; text-wrap: balance; }
-.lobe-2 { left: 76%; color: #dfe7fa; }
-.motto > .grad { max-width: 15em; margin: 40px auto 0; padding-bottom: .12em; font-size: clamp(40px, 5.8vw, 88px); line-height: 1; letter-spacing: -.05em; }
+.lobe { position: absolute; top: 50%; left: 28.5%; width: 27%; transform: translate(-50%, -50%); text-align: center;
+  font: 500 clamp(17px, 2.7vw, 22px)/1.25 var(--display); letter-spacing: -.025em; color: #aebbd9; text-wrap: balance; }
+.lobe-2 { left: 72.5%; color: #dfe7fa; }
+.motto > .grad { max-width: 15em; margin: 48px auto 0; padding-bottom: .12em; font-size: clamp(40px, 5.8vw, 88px); line-height: 1; letter-spacing: -.05em; }
 .coda-actions { justify-content: center; margin-top: 40px; }
 @media (max-width: 759px) {
-  .turn { max-width: 264px; }
-  .turn-d.turn-d { display: none; } .turn-m.turn-m { display: block; }
-  .lobe { left: 50%; top: 25%; width: 60%; font-size: 21px; } .lobe-2 { top: 74%; }
+  .lobe { left: 50%; top: 22%; width: 60%; font-size: 20px; } .lobe-2 { top: 77%; }
   .coda-actions { align-items: center; }
 }
