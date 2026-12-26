@@ -208,7 +208,7 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .ch-checked .body-2 { margin-top: 20px; color: #b7c3dc; }
 .ch-checked .ch-in > .h-key { max-width: min(14ch, 46vw); font-size: clamp(40px, 4.7vw, 72px); }
 
-/* 6 · enterprise: a separate offer, a light chapter */
+/* 6 · how it works: one round in four steps, a light chapter */
 .ch-ent { min-height: max(100vh, 820px); color: #040a1c;
   background: linear-gradient(180deg, #eef3ff 0%, #e6eeff 100%); }
 .ch-ent .label { color: #2349b4; }
@@ -221,16 +221,18 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .btn.btn-ink, .btn.btn-ink:hover { background: #040a1c; color: #eef3ff; box-shadow: none; }
 .btn.btn-ink:hover { background: #2349b4; }
 .stack-cap { font: 500 12px/1.2 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #3a4666; margin: 0 0 20px; }
-.stack ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(4, 10, 28, .18); }
+.stack ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(4, 10, 28, .18); }
 .stack li { border-bottom: 1px solid rgba(4, 10, 28, .18); padding: 22px 0; font: 500 clamp(20px, 1.8vw, 27px)/1.2 var(--display); letter-spacing: -.02em; color: #3a4666; }
-.stack .or { color: #5a6684; font-weight: 400; }
 .stack li.core { position: relative; padding: 40px 0; border-top: 1px solid #040a1c; border-bottom: 1px solid #040a1c; margin-top: -1px;
-  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
   background: linear-gradient(90deg, rgba(40, 83, 201, .08), rgba(40, 83, 201, 0) 70%); }
 .stack .core-name { font: 600 clamp(32px, 3.4vw, 52px)/1 var(--display); letter-spacing: -.04em; color: #040a1c; padding-left: 28px; position: relative; }
 .stack .core-name::before { content: ""; position: absolute; left: 4px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%;
   background: #2853c9; box-shadow: 0 0 0 5px rgba(40, 83, 201, .16), 0 0 0 11px rgba(40, 83, 201, .07); }
-.stack .core-tag { font: 500 12px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #2349b4; white-space: nowrap; }
+.stack li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 24px; align-items: baseline; }
+.stack .st-n { color: #040a1c; }
+.stack .st-d { font: 400 clamp(16px, 1.2vw, 18px)/1.5 var(--sans); letter-spacing: 0; color: #1b2440; text-wrap: pretty; }
+.stack li.core { align-items: center; }
+.ch-ent .body-2 { margin-top: 18px; }
 
 /* 7 · today: a calm slide; one fine horizon arc with one lit point at 1-2 o'clock */
 .ch-today { min-height: max(100vh, 820px); padding-top: 152px; padding-bottom: 40px; align-items: stretch;
@@ -318,13 +320,13 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
   .ch-checked .field-m { height: 440px; }
   .ent { gap: 56px; }
   .stack li { padding: 18px 0; }
-  .stack li.core { padding: 30px 0; flex-direction: column; gap: 12px; }
+  .stack li { grid-template-columns: 1fr; gap: 8px; }
+  .stack li.core { padding: 30px 0; gap: 12px; }
   .ch-today { padding-top: 96px; padding-bottom: 56px; }
   .ch-today .field-m.horizon { top: 0; }
   .ways .w-s { font-size: 17px; }
   .today { gap: 56px; }
   .today .body { margin-top: 24px; }
-  .ch-ent .h-key > span { display: inline; }
   .ch-ent .h-key { text-wrap: balance; }
   .ch-coda { padding-top: 96px; padding-bottom: 96px; }
   .coda-mark { margin-bottom: 48px; }
@@ -365,7 +367,7 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
     background: #000; box-shadow: 0 0 22px 16px #000; pointer-events: none; }
   .ch-anyone .body { max-width: 34rem; }
 }
-/* enterprise: the core dot sits inside the highlighted row */
+/* how it works: the core dot sits inside the highlighted row */
 .stack .core-name { padding-left: 44px; }
 .stack .core-name::before { left: 12px; }
 .foot-legal .nw { white-space: nowrap; }
