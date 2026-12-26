@@ -263,7 +263,6 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .ch-coda { justify-content: center; min-height: max(92vh, 780px); padding-top: 64px; padding-bottom: 136px;
   background: radial-gradient(46% 50% at 50% 38%, rgba(36, 78, 196, .24), transparent 72%), linear-gradient(180deg, #030919, #030919 70%, #01030a); }
 .coda { text-align: center; }
-.coda-mark { display: block; width: min(440px, 62vw); height: auto; aspect-ratio: 1; margin: 0 auto 72px; overflow: visible; }
 .motto { font: 600 clamp(30px, 4vw, 60px)/1.14 var(--display); letter-spacing: -.04em; margin: 0 auto; }
 .motto > span { display: block; color: #c9d3ec; font-weight: 500; text-wrap: balance; }
 .motto > .grad { color: transparent; font-weight: 600; }
@@ -329,8 +328,7 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
   .today .body { margin-top: 24px; }
   .ch-ent .h-key { text-wrap: balance; }
   .ch-coda { padding-top: 96px; padding-bottom: 96px; }
-  .coda-mark { margin-bottom: 48px; }
-  .ways { grid-template-columns: 1fr; }
+    .ways { grid-template-columns: 1fr; }
   .ways li, .ways li:nth-child(3) { border-left: 0; }
   .ways li + li { border-top: 1px solid rgba(169, 196, 255, .12); }
   .ways a, .ways li:first-child a, .ways li:nth-child(3) a { padding: 24px 0 22px; min-height: 0; }
@@ -405,13 +403,45 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 @media (max-width: 700px) { .backed { gap: 30px; } .backed .backed-n { gap: 20px 28px; min-height: 0; } .backed > div { width: 100%; } }
 .symbols{position:absolute}
 
-/* coda: two quiet lines build to one large payoff, set over the mark */
-.ch-coda { padding-top: 120px; padding-bottom: 120px; }
-.coda { position: relative; }
-.coda-mark { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(860px, 120vw); margin: 0; transform: translate(-50%, -50%); opacity: .26; }
-.motto > .was { font-size: clamp(20px, 2.1vw, 32px); line-height: 1.4; letter-spacing: -.025em; color: #9eabc9; }
-.motto > .was + .was { color: #d3dcf2; }
-.motto > .grad { max-width: 11.5em; margin: 32px auto 0; padding-bottom: .12em; font-size: clamp(42px, 7.2vw, 112px); line-height: .98; letter-spacing: -.055em; }
-.coda-actions { justify-content: center; margin-top: 48px; }
-@media (max-width: 1023px) { .coda-mark { width: min(580px, 120vw); } }
-@media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
+/* the difference: usual federated learning beside Infinitezero */
+.ch-diff { background: #000; min-height: 0; padding-top: 144px; padding-bottom: 144px; }
+.diff-top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 6vw; align-items: end; }
+.ch-diff .h-key { font-size: clamp(36px, 4.4vw, 66px); line-height: 1.02; max-width: 15ch; }
+.ch-diff .body { margin: 0; max-width: 34em; }
+.diff { width: 100%; margin-top: 80px; border-collapse: collapse; table-layout: fixed; text-align: left; }
+.diff th, .diff td { padding: 26px 32px 26px 0; vertical-align: baseline; border-top: 1px solid rgba(169, 196, 255, .16); }
+.diff thead th, .diff thead td { border-top: 0; padding-top: 0; font: 500 17px/1.4 var(--sans); color: #aab6cf; }
+.diff thead th:last-child { color: #f7f9ff; }
+.diff tbody th { font: 400 17px/1.5 var(--sans); color: #aab6cf; }
+.diff tbody td { font: 400 clamp(17px, 1.35vw, 19px)/1.5 var(--sans); color: #aab6cf; }
+.diff tbody td:last-child { font: 500 clamp(19px, 1.6vw, 23px)/1.35 var(--display); letter-spacing: -.015em; color: #f7f9ff; text-wrap: balance; }
+.diff td:last-child, .diff th:last-child { padding-right: 0; }
+.diff thead tr > :nth-child(1) { width: 24%; } .diff thead tr > :nth-child(2) { width: 30%; }
+@media (max-width: 1023px) { .diff-top { grid-template-columns: 1fr; } }
+@media (max-width: 759px) {
+  .ch-diff { padding-top: 104px; padding-bottom: 104px; }
+  .diff, .diff tbody, .diff tr, .diff tbody th, .diff tbody td { display: block; width: auto; }
+  .diff { margin-top: 56px; }
+  .diff thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .diff tbody tr { border-top: 1px solid rgba(169, 196, 255, .16); padding: 22px 0; }
+  .diff tbody th, .diff tbody td { border: 0; padding: 0; }
+  .diff tbody td { margin-top: 8px; }
+  .diff tbody td:nth-child(2)::before { content: "Usually: "; }
+}
+
+/* coda: the mark turned on its side, so the figure becomes infinity; each loop holds one line */
+.ch-coda { padding-top: 112px; padding-bottom: 128px; }
+.turn { position: relative; max-width: 1180px; margin: 0 auto; }
+.turn svg { display: block; width: 100%; height: auto; overflow: visible; }
+.turn-m.turn-m { display: none; }
+.lobe { position: absolute; top: 50%; left: 23.5%; width: 26%; transform: translate(-50%, -50%); text-align: center;
+  font: 500 clamp(20px, 2.5vw, 36px)/1.18 var(--display); letter-spacing: -.03em; color: #aebbd9; text-wrap: balance; }
+.lobe-2 { left: 76%; color: #dfe7fa; }
+.motto > .grad { max-width: 15em; margin: 40px auto 0; padding-bottom: .12em; font-size: clamp(40px, 5.8vw, 88px); line-height: 1; letter-spacing: -.05em; }
+.coda-actions { justify-content: center; margin-top: 40px; }
+@media (max-width: 759px) {
+  .turn { max-width: 264px; }
+  .turn-d.turn-d { display: none; } .turn-m.turn-m { display: block; }
+  .lobe { left: 50%; top: 25%; width: 60%; font-size: 21px; } .lobe-2 { top: 74%; }
+  .coda-actions { align-items: center; }
+}
