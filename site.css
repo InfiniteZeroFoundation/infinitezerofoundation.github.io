@@ -433,9 +433,10 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 .ch-coda { padding-top: 120px; padding-bottom: 120px; }
 .coda { position: relative; }
 .coda-mark { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(860px, 120vw); margin: 0; transform: translate(-50%, -50%); opacity: .26; }
-.motto > .was { font-size: clamp(20px, 2.1vw, 32px); line-height: 1.4; letter-spacing: -.025em; color: #9eabc9; }
+.motto > .was { font-size: clamp(18px, 1.7vw, 25px); line-height: 1.4; letter-spacing: -.025em; color: #9eabc9; }
 .motto > .was + .was { color: #d3dcf2; }
-.motto > .grad { max-width: 12em; margin: 24px auto 0; padding-bottom: .12em; font-size: clamp(32px, 4.2vw, 60px); line-height: 1.04; letter-spacing: -.045em; }
+.motto > .grad { width: fit-content; max-width: none; margin: 20px auto 0; padding: 0 .06em .14em; font-size: clamp(27px, 2.8vw, 41px); line-height: 1.1; letter-spacing: -.04em; white-space: nowrap; }
 .coda-actions { justify-content: center; margin-top: 48px; }
 @media (max-width: 1023px) { .coda-mark { width: min(580px, 120vw); } }
 @media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
+@media (max-width: 759px) { .motto > .was { font-size: 16.5px; } .motto > .grad { margin-top: 14px; font-size: min(5.6vw, 27px); } }
