@@ -440,3 +440,15 @@ h1 span { display: block; color: transparent; background: linear-gradient(100deg
 @media (max-width: 1023px) { .coda-mark { width: min(580px, 120vw); } }
 @media (max-width: 759px) { .coda-mark { margin: 0; } .coda-actions { align-items: center; } }
 @media (max-width: 759px) { .motto > .was { font-size: 16.5px; } .motto > .grad { margin-top: 14px; font-size: min(5.6vw, 27px); } }
+
+/* privacy and terms pages */
+.legal { max-width: calc(720px + 2 * var(--pad)); margin: 0 auto; padding: 156px var(--pad) 112px; }
+.legal h1 { font-size: clamp(36px, 5vw, 54px); line-height: 1.1; letter-spacing: -.035em; }
+.legal h2 { margin: 44px 0 10px; font-size: 21px; line-height: 1.3; letter-spacing: -.015em; }
+.legal p { color: var(--body); }
+.legal p + p { margin-top: 14px; }
+.legal .legal-date { margin-top: 14px; font-size: 14px; color: #aab6cf; }
+.legal .legal-lead { margin-top: 28px; font-size: 19px; color: var(--text); }
+.legal a { text-underline-offset: 3px; overflow-wrap: anywhere; }
+.legal a:hover, .foot-legal a:hover { color: #fff; }
+.foot-legal a { text-underline-offset: 3px; }
